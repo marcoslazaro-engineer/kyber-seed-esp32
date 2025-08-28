@@ -1,0 +1,21 @@
+warning: the value '0x40' is invalid for SOC_CPU_WATCHPOINT_MAX_REGION_SIZE (defined at /home/marcos/esp/esp-idf/./components/soc/esp32s3/include/soc/Kconfig.soc_caps.in:378), which has type int -- assignment ignored
+/tmp/kconfgen_tmp4i9uvc4f:216: warning: '1' is not a valid value for the bool symbol SOC_SDM_GROUPS (defined at /home/marcos/esp/esp-idf/./components/soc/esp32s3/include/soc/Kconfig.soc_caps.in:762). Assignment ignored.
+CMake Error at /home/marcos/esp/esp-idf/tools/cmake/component.cmake:479 (add_library):
+  Cannot find source file:
+
+    /home/marcos/esp/kyber-seed-esp32/components/kyber/src/kyber_utils.c
+
+  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm
+  .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90
+  .f95 .f03 .hip .ispc
+Call Stack (most recent call first):
+  components/kyber/CMakeLists.txt:1 (idf_component_register)
+
+
+CMake Error at /home/marcos/esp/esp-idf/tools/cmake/component.cmake:479 (add_library):
+  No SOURCES given to target: __idf_kyber
+Call Stack (most recent call first):
+  components/kyber/CMakeLists.txt:1 (idf_component_register)
+
+
+CMake Generate step failed.  Build files cannot be regenerated correctly.
