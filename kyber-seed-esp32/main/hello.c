@@ -31,7 +31,7 @@ void gen_seed(uint8_t *seed, size_t len) {
         memcpy(entropy + i, &r, 4);
     }
 
-    // Postprocesamiento top-tier NIST: SHAKE256 para uniformidad
+    // Shake256 uniform
     keccak_state st;
     shake256_init(&st);
     shake256_absorb(&st, entropy, sizeof(entropy));
