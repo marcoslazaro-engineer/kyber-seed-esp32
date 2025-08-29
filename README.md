@@ -35,7 +35,7 @@ Replace /dev/ttyACM0 with the actual port of your ESP32-S3 board.
 
 
 
-##License
+## License
 
 No license is granted.
 
@@ -48,3 +48,4 @@ All rights are reserved by the author.
 Unauthorized usage, even privately, is legally prohibited.
 
 If you wish to use this project or parts of it, you must contact the author for explicit permission.
+
