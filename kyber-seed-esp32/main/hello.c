@@ -50,7 +50,7 @@ void app_main(void) {
     trigger_low();
     int64_t t1 = esp_timer_get_time();
 
-printf("Seed aleatoria top-tier MIT/NIST/IEEE (%lld us):\n", (long long int)(t1 - t0));
+printf("Random seed (%lld us):\n", (long long int)(t1 - t0));
 
 
     for (int i = 0; i < 32; i++) {
